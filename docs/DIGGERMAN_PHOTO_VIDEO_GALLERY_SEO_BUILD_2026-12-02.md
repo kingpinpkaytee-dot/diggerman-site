@@ -46,3 +46,13 @@ GitHub source retrieval confirmed:
 All code and content changes listed above are confirmed as GitHub source commits. This does **not** independently confirm that GitHub Pages has deployed each latest revision or that every Cloudinary image/video loads correctly through the public website. Public crawler responses observed earlier were stale or unavailable for some pages. Live page validation, Google indexing, and social publishing remain outstanding.
 
 No new Google Search Console submissions were performed. No social posts were published and no continuous Marketing CEO/automation agent execution is claimed by this build record.
+
+
+## Public verification checkpoint — 2 December 2026
+A fresh web-crawler check was attempted after the source commits:
+- DiggerMan Official Website returned a crawl marked **last week** and still displayed the pre-gallery placeholder in its public representation. This is stale relative to the confirmed GitHub source update.
+- DiggerMan Media Press Kit and Official Hub were crawled **today**, but both still displayed older page content without the latest gallery navigation or the just-populated image/video panels.
+- The new gallery URL `https://kingpinpkaytee-dot.github.io/diggerman-site/gallery/` was not accessible through the web verification tool. Retrying the directory route, extension route and raw-content route also produced access errors.
+- GitHub's available connector did not expose the Pages configuration/deployment API; branch searches did not reveal a `gh-pages` deployment branch. No GitHub Actions push runs were returned earlier for the source commits.
+
+**Conclusion:** The gallery and filled slots are committed and source-validated, but their deployment to GitHub Pages and live media loading are not confirmed. Do not treat this as a live launch or an indexing success yet. The next investigation must verify the Pages publishing source and latest deployment using GitHub repository Settings → Pages or a GitHub Pages deployment/status view. No additional edits or GSC submissions should be made merely to overcome stale crawler output.
