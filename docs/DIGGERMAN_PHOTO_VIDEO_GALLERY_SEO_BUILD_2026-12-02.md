@@ -1,0 +1,48 @@
+# DiggerMan Photo & Video Gallery SEO Build
+**Date:** 2 December 2026  
+**Project:** DiggerMan Promotion Campaign / The Kingpin Entertainment
+
+## Objective
+Populate existing empty photo and video presentation slots across the DiggerMan public website network using the owner-approved media already uploaded from the Acer source collection to Cloudinary. Only after those existing slots were filled, build the larger central DiggerMan Photo & Video SEO Gallery.
+
+## Existing website slots populated
+- **DiggerMan Official Hub** — replaced the empty Riverlea Archive visual tile in the Preferred Photos & Gallery section with the Cloudinary Riverlea West night music scene image. Commit: `ef5dc4215ed2b1b53979dfa813cb03353f9f5290`.
+- **DiggerMan Official Website** — replaced the FUTURE IMAGE SPACE tile with NO LOOKING BACK Album 1 artwork and populated the Early Video Archive card with the owner-approved DiggerMan Music Catalogue promotional video. Commit: `e2ef70c8b57e97b4e05acbc589277d0146fc9ec6`.
+- **DiggerMan Media Press Kit** — replaced the blank Riverlea Archive visual tile with the Riverlea West scene image and populated the Early Video Archive card with the same owner-approved catalogue promotional video. Commit: `0dbe42f6dc78d89b94cdf889300522cb03cbf1ef`.
+- **Other reviewed assets** — the Artist Spotlight portrait asset, Hub and Press Kit preferred portrait assets, Official Website Baby artwork, Riverlea Archive images and Music Catalogue release artwork were already present in source. No unnecessary duplicates were added.
+
+## Central gallery
+- **Page:** `gallery/index.html`
+- **Public URL:** https://kingpinpkaytee-dot.github.io/diggerman-site/gallery/
+- **Page commit:** `9e7828185dea6eff555fde0d857bc4b355842aef`
+- **Inventory:** 25 image cards and 1 video embed.
+- **Image groupings:** artist portraits and Riverlea visual history; official release artwork; vertical social campaign artworks.
+- **Video:** DiggerMan Music Catalogue promo, hosted at Cloudinary and tagged `owner-approved`, `reviewed`, and `organic-rotation`.
+- **SEO implementation:** unique title/description/keywords, canonical URL, Open Graph and Twitter preview metadata, descriptive image alt text and captions, responsive presentation, lazy image loading, JSON-LD `ImageGallery`, 25 `ImageObject` records, and one `VideoObject` record.
+
+## Sitemap
+- Updated `sitemap.xml` with the gallery URL, accurate source update date, 25 image entries, and one video entry.
+- Sitemap commit: `ecbe6fd21f592ab760a8d8462807ddce3e3912bc`.
+- Source validation found the gallery URL, 28 image entries total across the sitemap (including 3 pre-existing image entries), one video entry, and the video namespace.
+
+## Internal discovery links added
+- Official Hub: `084a9c78cdc77888f45cc544b9ed216a0b26e8ef`
+- DiggerMan Official Website: `d2fbba0d8f45b635eb78b8a3ae4ff1145780c56b`
+- 68-track Music Catalogue: `aa58ac49351edc83e7d76e744b31c2a993ac602f`
+- Media Press Kit: `0866bc7ee8febf4f95a110e6b5d9cd278d1d9000`
+- Artist Spotlight: `f447a6ec872ebf7c77b8fa6143e42b36d3603980`
+- Riverlea West / Kingpin site: `70b23c3b8097e9c15462ed4aa9175f59837ea741`
+
+## Source-level validation
+GitHub source retrieval confirmed:
+- gallery HTML exists and contains 25 image cards and 1 video element;
+- all 25 gallery images use lazy loading;
+- canonical URL is present;
+- JSON-LD parses successfully and declares `ImageGallery` and `VideoObject`;
+- sitemap contains the gallery URL and image/video entries;
+- all six public-information assets link to the gallery.
+
+## Deployment and promotion status — not yet verified
+All code and content changes listed above are confirmed as GitHub source commits. This does **not** independently confirm that GitHub Pages has deployed each latest revision or that every Cloudinary image/video loads correctly through the public website. Public crawler responses observed earlier were stale or unavailable for some pages. Live page validation, Google indexing, and social publishing remain outstanding.
+
+No new Google Search Console submissions were performed. No social posts were published and no continuous Marketing CEO/automation agent execution is claimed by this build record.
