@@ -79,7 +79,7 @@
   <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/music/</loc><lastmod>2026-12-02</lastmod></url>
   <url>
     <loc>https://kingpinpkaytee-dot.github.io/diggerman-site/gallery/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/f_auto,q_auto,w_1200/v1788914912/diggerman/site-backups/2026-09-09/diggerman-preferred-photo-preserved.jpg</image:loc><image:title>DiggerMan Preferred Artist Portrait</image:title><image:caption>DiggerMan Preferred Artist Portrait — official DiggerMan media gallery.</image:caption></image:image>
@@ -116,5 +116,11 @@
       <video:publication_date>2026-12-01T02:12:49+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  
+    <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/v1796276846/diggerman/gallery/celestial-frequency/promo-nightlife.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY campaign — Same Vision, Bigger Dreams</image:title><image:caption>Same Vision, Bigger Dreams — official DiggerMan CELESTIAL FREQUENCY campaign visual.</image:caption></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/v1796276850/diggerman/gallery/celestial-frequency/promo-performance.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY campaign — Stage Is Home</image:title><image:caption>Stage Is Home — official DiggerMan CELESTIAL FREQUENCY campaign visual.</image:caption></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/v1796276855/diggerman/gallery/celestial-frequency/promo-rooftop.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY campaign — Same Dreams, Bigger Moves</image:title><image:caption>Same Dreams, Bigger Moves — official DiggerMan CELESTIAL FREQUENCY campaign visual.</image:caption></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/v1796276860/diggerman/gallery/celestial-frequency/promo-street.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY campaign — Riverlea to the World</image:title><image:caption>Riverlea to the World — official DiggerMan CELESTIAL FREQUENCY campaign visual.</image:caption></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/v1796276864/diggerman/gallery/celestial-frequency/promo-studio.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY campaign — Real Music, Real Stories</image:title><image:caption>Real Music, Real Stories — official DiggerMan CELESTIAL FREQUENCY campaign visual.</image:caption></image:image>
   </url>
 </urlset>
