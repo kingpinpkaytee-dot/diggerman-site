@@ -107,3 +107,7 @@ Source commits:
 - Master sitemap: `2b8d8878d638d9b2045581cc07a142f92e5c503f`
 
 Cloudinary inventory confirms all five new public assets. The final Pages deployment and public live-page checks remain the next verification gate. Google indexing has not been claimed or requested from this session; the owner will submit the final sitemap/indexing requests through Search Console.
+
+
+### Final gallery quality pass — 3 December 2026
+A live HTML read-back confirmed the 30 cards and 30 JSON-LD ImageObject records were present after deployment. The five new campaign assets have descriptive alt text and captions. The follow-up source commit `f4f5d3ac5d658e38386a5a92243801d9d4e4bef5` corrected a stylesheet line break for the new campaign-card rule and refreshed Open Graph, Twitter and ImageGallery descriptions to mention the five campaign visuals. The resulting gallery remains at 30 image cards and preserves the single existing catalogue video.
