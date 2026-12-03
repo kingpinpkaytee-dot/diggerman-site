@@ -111,3 +111,13 @@ Cloudinary inventory confirms all five new public assets. The final Pages deploy
 
 ### Final gallery quality pass — 3 December 2026
 A live HTML read-back confirmed the 30 cards and 30 JSON-LD ImageObject records were present after deployment. The five new campaign assets have descriptive alt text and captions. The follow-up source commit `f4f5d3ac5d658e38386a5a92243801d9d4e4bef5` corrected a stylesheet line break for the new campaign-card rule and refreshed Open Graph, Twitter and ImageGallery descriptions to mention the five campaign visuals. The resulting gallery remains at 30 image cards and preserves the single existing catalogue video.
+
+
+### Final public deployment and crawl-discovery verification — 3 December 2026
+- Final DiggerMan Pages deployment for the gallery and sitemap changes: **success**, run `47045902226`, head commit `09c5391e5145a53d49ad14d1ae47cfbd9b90a5c0`.
+- Public gallery HTML fetched from the live URL and confirmed: 30 visible `figure` image cards, 30 ImageObject entries, all five new campaign image URLs, the campaign section, and the existing catalogue MP4 source. The corrected campaign CSS rule is present and the malformed literal separator is absent.
+- Live DiggerMan XML sitemap fetched: 74 URL entries, 33 image metadata references total (three on the DiggerMan home URL and 30 on the gallery URL), one video metadata entry, and gallery `lastmod=2026-12-03`.
+- Live root sitemap fetched: nine URL entries and gallery `lastmod=2026-12-03`.
+- Live host-level `robots.txt` fetched and contains four sitemap directives.
+
+The public publishing and sitemap-discovery preparation is now complete. No Search Console submission or Google indexing claim is made; the owner will request final indexing through GSC.
