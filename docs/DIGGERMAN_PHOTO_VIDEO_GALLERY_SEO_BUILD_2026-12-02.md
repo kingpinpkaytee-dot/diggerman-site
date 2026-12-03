@@ -62,3 +62,48 @@ A fresh web-crawler check was attempted after the source commits:
 An additional repository-directory audit located and checked the dedicated `riverlea-west-archive/index.html` page (not just the company-site root page). It already contains three populated image elements: the DiggerMan preferred portrait, Riverlea West night music scene and NO LOOKING BACK artwork. Its “Archive Collection” cards are editorial category summaries rather than empty image/video placeholders. The Artist Spotlight already contains its approved portrait; the genre guide has its preferred artist portrait; the music catalogue has 25 existing release artwork images; and the SmartLinks promotion page contains active third-party embedded SmartLink panels. No empty media placeholders were identified on those reviewed pages.
 
 **Slot audit result:** the identified empty media slots in the Hub, main Official Website and Press Kit were filled before the central gallery page was created. The dedicated Riverlea archive, Artist Spotlight, genre guide, catalogue and SmartLinks pages were checked and their existing media elements were already populated. This is a source inspection result; it does not override the unresolved GitHub Pages live-deployment status above.
+
+
+## Gallery media audit and repair — 3 December 2026
+
+### Audit result
+The live gallery was fetched and checked from the connected Acer. A PowerShell HTTP HEAD audit returned **200 OK for all 25 existing image URLs and 200 OK for the existing MP4 video URL**. This means no currently displayed gallery image/video URL was returning a broken HTTP response at audit time.
+
+The audit also compared the gallery against the DiggerMan Hub Acer media library and Cloudinary inventory. It identified five existing CELESTIAL FREQUENCY campaign visuals in the owner-managed Hub media library that had not yet been added to the public Cloudinary gallery. These were the five missing media entries to repair.
+
+### Five visuals uploaded to Cloudinary
+The five Acer-origin files were fetched from the public DiggerMan Hub GitHub raw media paths and uploaded to Cloudinary as public JPG assets, without deleting or replacing any previous assets.
+
+| Public ID | Gallery caption | Dimensions | Bytes |
+|---|---|---:|---:|
+| `diggerman/gallery/celestial-frequency/promo-nightlife` | Same Vision, Bigger Dreams | 437×390 | 66,030 |
+| `diggerman/gallery/celestial-frequency/promo-performance` | Stage Is Home | 315×398 | 57,539 |
+| `diggerman/gallery/celestial-frequency/promo-rooftop` | Same Dreams, Bigger Moves | 384×412 | 72,784 |
+| `diggerman/gallery/celestial-frequency/promo-street` | Riverlea to the World | 435×407 | 84,921 |
+| `diggerman/gallery/celestial-frequency/promo-studio` | Real Music, Real Stories | 435×412 | 74,378 |
+
+All five assets carry the tags `diggerman`, `acer-import`, `celestial-frequency`, `gallery`, `campaign-visual`, and `phase-15`, and Cloudinary confirmed them as `type=upload` with `placeholder=false`.
+
+### Gallery implementation
+- Added a distinct **CELESTIAL FREQUENCY Campaign Visuals** section with five visible image cards and descriptive alt text/captions.
+- Expanded the gallery from 25 to **30 image cards**.
+- Expanded the ImageGallery JSON-LD `associatedMedia` list from 25 to **30 ImageObject records**.
+- Updated page description text to mention the campaign visuals.
+- Existing 25 images and the original MP4 embed were preserved.
+- Existing video was independently re-listed in Cloudinary: public MP4, 768×1344, 1,913,310 bytes, public upload type. The Acer HTTP audit returned 200 for its delivery URL. Video remains identified as the catalogue promo; no separate new video upload was necessary.
+
+### Sitemap updates
+- DiggerMan site sitemap: gallery `lastmod=2026-12-03`, plus five additional `image:image` references (30 gallery image references total), retaining the existing video metadata.
+- Master root sitemap: gallery `lastmod=2026-12-03`.
+- Host-level root `robots.txt` already lists all four Phase 15 sitemaps. The new gallery images are therefore discoverable through the DiggerMan sitemap and the master sitemap points crawlers to the gallery URL.
+
+### Known non-blocking URL hygiene item
+The existing Night Life vertical artwork Cloudinary public ID contains a duplicated path segment (`diggerman/gallery/social/diggerman/gallery/social/night-life-vertical`). Its current delivery URL returned 200, so it was not part of the five missing-media repair and was not renamed or deleted during this task. This avoids breaking already-published references; a canonical rename can be considered separately if all referring URLs are updated together.
+
+### Verification status
+Source commits:
+- Gallery HTML and JSON-LD: `3410ab5e6e5cbf1a1e6d4ab370b750d94b0bc809`
+- DiggerMan sitemap: `d63ad6eb2c173081273ea957ff3abc7ff78f77d6`
+- Master sitemap: `2b8d8878d638d9b2045581cc07a142f92e5c503f`
+
+Cloudinary inventory confirms all five new public assets. The final Pages deployment and public live-page checks remain the next verification gate. Google indexing has not been claimed or requested from this session; the owner will submit the final sitemap/indexing requests through Search Console.
