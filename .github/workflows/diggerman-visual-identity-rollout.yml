@@ -66,9 +66,9 @@ jobs:
               if 'id="diggerman-google-status-badge"' not in updated:
                   updated, n = re.subn(r"(<body\b[^>]*>)", r"\1\n" + badge, updated, count=1, flags=re.I)
               if 'id="diggerman-network-avatar-watermark-v2"' not in updated:
-                  updated, n = re.subn(r"</head>", css2 + "\\n</head>", updated, count=1, flags=re.I)
+                  updated, n = re.subn(r"</head>", css2 + "\n</head>", updated, count=1, flags=re.I)
               if 'id="diggerman-avatar-watermark-v2"' not in updated:
-                  updated, n = re.subn(r"(<body\\b[^>]*>)", r"\\1\\n" + watermark, updated, count=1, flags=re.I)
+                  updated, n = re.subn(r"(<body\b[^>]*>)", r"\1\n" + watermark, updated, count=1, flags=re.I)
               if updated != original:
                   path.write_text(updated, encoding="utf-8")
                   changed.append(str(path))
