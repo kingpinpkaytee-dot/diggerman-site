@@ -132,6 +132,14 @@ body :is(a,.nav a,.btn){text-shadow:0 1px 3px rgba(0,0,0,.48)}
 body :is(a[href*="spotify"],a[href*="tidal"],a[href*="apple"],a[href*="deezer"],a[href*="amazon"],a[href*="youtube"],a[href*="shazam"],a[href*="qobuz"],a[href*="soundcloud"]){
   text-decoration-thickness:1px;text-underline-offset:3px;
 }
+
+/* Catch residual dark inline text and labels across scrolling sections. */
+body{color:rgba(255,255,255,.86)!important;-webkit-text-fill-color:rgba(255,255,255,.86)}
+body :is(span,strong,em,b,i,a,td,th,caption,summary,button){
+  color:rgba(255,255,255,.86)!important;
+  -webkit-text-fill-color:rgba(255,255,255,.86)!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.58);
+}
 </style>
 <style id="diggerman-social-dashboard-v1">
 .dg-social-dashboard{box-sizing:border-box;max-width:1120px;margin:34px auto 28px;padding:24px clamp(16px,3vw,28px);border:1px solid rgba(225,184,78,.58);border-radius:20px;background:linear-gradient(135deg,rgba(5,13,27,.88),rgba(16,24,39,.82));backdrop-filter:blur(9px);box-shadow:0 16px 44px rgba(0,0,0,.24);color:#fff}
