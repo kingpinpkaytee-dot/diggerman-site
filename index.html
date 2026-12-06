@@ -305,6 +305,132 @@ body :is(span,strong,em,b,i,a,td,th,caption,summary,button){
   }
 }
 </style>
+
+<style id="diggerman-desktop-nav-dashboard-layout-v2">
+/* Desktop navigation repair: keep the Songstats destination fully visible and prevent the menu from forcing the page off-center. */
+@media (min-width: 751px) {
+  .nav {
+    display: grid !important;
+    grid-template-columns: minmax(112px, auto) minmax(0, 1fr) minmax(210px, 245px) !important;
+    align-items: center !important;
+    gap: 12px 16px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 14px clamp(16px, 3vw, 48px) !important;
+    box-sizing: border-box !important;
+  }
+  .nav > .brand {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+    white-space: nowrap;
+  }
+  .nav > .navlinks {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    align-content: center !important;
+    gap: 7px 12px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    white-space: normal !important;
+  }
+  .nav > .navlinks a {
+    display: inline-block;
+    flex: 0 0 auto;
+    margin: 0 !important;
+    white-space: nowrap;
+    font-size: clamp(.72rem, .84vw, .88rem);
+    line-height: 1.25;
+  }
+  .nav > .team-outbound-link {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    align-self: center;
+    display: inline-flex !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 245px !important;
+    margin: 0 !important;
+    padding: .55rem .7rem !important;
+    box-sizing: border-box !important;
+  }
+  .nav > .team-outbound-link .brand-mark {
+    flex: 0 0 32px !important;
+    width: 32px !important;
+    height: 32px !important;
+  }
+  .nav > .team-outbound-link .brand-copy {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0 !important;
+    flex-direction: column;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: .82rem;
+    line-height: 1.16;
+  }
+  .nav > .team-outbound-link .team-link-check {
+    font-size: .64rem;
+    line-height: 1.12;
+  }
+
+  /* Keep the social dashboard centered within the available content width. */
+  .dg-social-dashboard {
+    position: relative;
+    left: auto !important;
+    right: auto !important;
+    transform: none !important;
+    width: min(1120px, calc(100% - 48px)) !important;
+    max-width: 1120px !important;
+    margin: 34px auto 28px !important;
+  }
+  .dg-social-grid {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  }
+}
+
+/* At narrower desktop widths, place the navigation links on their own full-width row. */
+@media (min-width: 751px) and (max-width: 1180px) {
+  .nav {
+    grid-template-columns: minmax(112px, 1fr) minmax(210px, 245px) !important;
+  }
+  .nav > .brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .nav > .team-outbound-link {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .nav > .navlinks {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: flex-start !important;
+  }
+}
+
+@media (min-width: 751px) and (max-width: 900px) {
+  .nav {
+    padding-left: 18px !important;
+    padding-right: 18px !important;
+  }
+  .nav > .navlinks a {
+    font-size: .78rem;
+  }
+}
+</style>
+
 </head>
 <body>
 
