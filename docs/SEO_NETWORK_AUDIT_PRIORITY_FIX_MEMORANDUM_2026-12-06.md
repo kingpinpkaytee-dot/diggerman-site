@@ -32,15 +32,18 @@ Two priority fixes have been committed to the DiggerMan Official Website reposit
 **Date evidence:** GitHub commit `bcefeddf6bd732b5cc71c1bcc5330e453af4882c` is dated **4 December 2026, 20:32:18 UTC** and updates the 74 page files represented in this sitemap: 68 individual track pages plus six main/site-section pages. Each sitemap URL was mapped against that commit's changed-file list; all 74 mappings matched.
 
 **Repair committed:**
-- Set the verified `lastmod` date to `2026-12-04` for all 74 XML sitemap entries.
-- Updated the 74 corresponding dates in the human-readable sitemap.
+- Set `lastmod=2026-12-04` for the 74 URLs according to the verified 4 December source commit, then advanced the DiggerMan home URL to `2026-12-06` after the desktop layout source change on 6 December.
+- Updated the corresponding human-readable row and the master host-level sitemap entry for `/diggerman-site/` to `2026-12-06`.
+- Final DiggerMan sitemap state: 1 home URL dated `2026-12-06`, 73 other URLs dated `2026-12-04`, and no missing `lastmod` values.
 - No page URLs, catalogue entries, image metadata or video metadata were removed.
 
 **Source commits:**
-- XML sitemap: `4bde309ba9c44bc34ffb0c476deb83dd27ce049c`
-- Human-readable sitemap: `bcd8eb158690a3241e302f30b4880845de260a55`
+- Initial XML lastmod repair: `4bde309ba9c44bc34ffb0c476deb83dd27ce049c`
+- Initial human-readable lastmod repair: `bcd8eb158690a3241e302f30b4880845de260a55`
+- DiggerMan home-page sitemap date refresh: XML `6660b2609265a9ac0e919907bec4139ebfa5b45a`, human-readable `63bccb1c8a1bc8eae30c67b02bb745c5c0635ba2`
+- Master host sitemap date refresh: XML `674d5e80fcf494b499a42f2a4a4e3014258d2f13`, human-readable `d846ef3e82f401043e008a27f1ca6e83be83f563`
 
-**Live verification:** The public human-readable sitemap was fetched after the updates and returned **74 URLs**, with **74/74** showing `2026-12-04`. The XML source also reads as 74 entries with no missing `lastmod` values.
+**Source verification:** The latest GitHub XML contains **74 URLs**, with **0 missing `lastmod` fields**: one home URL at `2026-12-06` and 73 other URLs at `2026-12-04`. The human-readable sitemap source shows the same dates. The master host XML and human-readable sitemap sources now also show the DiggerMan Official home URL at `2026-12-06`. A previously fetched public crawler view still showed the earlier date, so cache propagation should be rechecked before treating the web-crawler snapshot as fresh.
 
 ## Cross-site visual audit snapshot
 
