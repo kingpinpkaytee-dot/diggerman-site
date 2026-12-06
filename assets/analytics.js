@@ -4,6 +4,14 @@
  */
 (() => {
   "use strict";
+  // Load the shared official social footer on every DiggerMan catalogue page.
+  // Existing homepage/social dashboard content is preserved and augmented in place.
+  const socialFooterScript = document.createElement("script");
+  socialFooterScript.src = "https://kingpinpkaytee-dot.github.io/social-footer.js";
+  socialFooterScript.defer = true;
+  socialFooterScript.crossOrigin = "anonymous";
+  document.head.appendChild(socialFooterScript);
+
 
   const CONFIG = {
     containerId: "GTM-KWM2BWTS",
