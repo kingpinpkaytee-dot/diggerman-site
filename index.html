@@ -163,6 +163,41 @@ body :is(span,strong,em,b,i,a,td,th,caption,summary,button){
 @media(max-width:600px){.dg-social-dashboard{margin:24px 12px;padding:18px 14px}.dg-social-link{min-height:64px;padding:10px 11px}}
 @media(prefers-reduced-motion:reduce){.dg-social-link{transition:none}.dg-social-link:hover{transform:none}}
 </style>
+<style id="diggerman-box-contrast-and-logo-color-fix-v2">
+/* Keep white-glass typography on dark page areas; restore crisp native text on light cards and white link tiles. */
+:is(.section,.link,.card,.gallery-card,.article,.links a,.team-outbound-link,.skip-link){color:#172033!important;-webkit-text-fill-color:#172033!important;text-shadow:none!important}
+:is(.section,.link,.card,.gallery-card,.article,.links a,.team-outbound-link,.skip-link) :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,label,small,figcaption,blockquote,.lead,.tag,.sub,span,strong,em,b,i,a,td,th,caption,summary,button){color:#172033!important;-webkit-text-fill-color:#172033!important;text-shadow:none!important}
+:is(.cta,.btn,.btn.dark,.cta *,.btn *,.btn.dark *){color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important}
+.team-outbound-link{background:#fff!important;color:#172033!important;-webkit-text-fill-color:#172033!important}
+.team-outbound-link .brand-copy,.team-outbound-link .brand-copy strong{color:#172033!important;-webkit-text-fill-color:#172033!important;text-shadow:none!important}
+.team-outbound-link .team-link-check{color:#147d43!important;-webkit-text-fill-color:#147d43!important;text-shadow:none!important}
+.team-outbound-link .team-link-check svg{color:#147d43!important;stroke:#147d43!important}
+.team-outbound-link .brand-mark{color:#303746!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important}
+.team-outbound-link .brand-mark svg{fill:currentColor!important;color:inherit!important}
+.team-outbound-link[data-brand="spotify"] .brand-mark{color:#1DB954!important;background:#eaf8ef!important}
+.team-outbound-link[data-brand="applemusic"] .brand-mark{color:#FA243C!important;background:#fff0f2!important}
+.team-outbound-link[data-brand="youtubemusic"] .brand-mark{color:#FF0033!important;background:#fff0f1!important}
+.team-outbound-link[data-brand="deezer"] .brand-mark{color:#7B61FF!important;background:#f1efff!important}
+.team-outbound-link[data-brand="tidal"] .brand-mark{color:#111827!important;background:#eef0f3!important}
+.team-outbound-link[data-brand="amazonmusic"] .brand-mark{color:#00A8E0!important;background:#e9f9ff!important}
+.team-outbound-link[data-brand="qobuz"] .brand-mark{color:#0070EF!important;background:#edf5ff!important}
+.team-outbound-link[data-brand="shazam"] .brand-mark{color:#0088FF!important;background:#eaf4ff!important}
+.team-outbound-link[data-brand="soundcloud"] .brand-mark{color:#FF5500!important;background:#fff1e9!important}
+.team-outbound-link[data-brand="facebook"] .brand-mark{color:#1877F2!important;background:#edf4ff!important}
+.team-outbound-link[data-brand="instagram"] .brand-mark{color:#D62976!important;background:#fff0f7!important}
+.team-outbound-link[data-brand="tiktok"] .brand-mark{color:#111827!important;background:#eefcff!important}
+.team-outbound-link[data-brand="threads"] .brand-mark,.team-outbound-link[data-brand="x"] .brand-mark{color:#111827!important;background:#f1f2f4!important}
+.team-outbound-link[data-brand="reddit"] .brand-mark{color:#FF4500!important;background:#fff1eb!important}
+.team-outbound-link[data-brand="discord"] .brand-mark{color:#5865F2!important;background:#f0f1ff!important}
+.team-outbound-link[data-brand="musicbrainz"] .brand-mark{color:#BA478F!important;background:#fff0fa!important}
+.team-outbound-link[data-brand="linkedin"] .brand-mark{color:#0A66C2!important;background:#edf5ff!important}
+/* Restore the original four-colour Google G in the GSC site-status badge. */
+.dg-google-status__g{color:transparent!important;-webkit-text-fill-color:transparent!important;background:conic-gradient(from -45deg,#4285F4 0 25%,#34A853 25% 48%,#FBBC05 48% 70%,#EA4335 70% 88%,#4285F4 88%)!important;-webkit-background-clip:text!important;background-clip:text!important;text-shadow:none!important}
+.dg-google-status__copy strong{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important}
+.dg-google-status__copy small{color:#e9d7a0!important;-webkit-text-fill-color:#e9d7a0!important;text-shadow:none!important}
+.dg-social-dashboard .dg-social-copy strong{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important}
+.dg-social-dashboard .dg-social-copy small{color:rgba(255,255,255,.82)!important;-webkit-text-fill-color:rgba(255,255,255,.82)!important;text-shadow:none!important}
+</style>
 </head>
 <body>
 <div id="diggerman-avatar-watermark-v2" aria-hidden="true"></div>
