@@ -23,7 +23,7 @@ Two priority fixes have been committed to the DiggerMan Official Website reposit
 
 **Source commit:** `dfdb51fbcf3754d76193883e1449e01cb02b22c5`
 
-**Verification status:** The CSS patch is present in the committed GitHub source. A post-change visual screenshot and viewport-by-viewport desktop rendering check have not yet completed, so the visual fix is not marked as screenshot-verified.
+**Verification:** The updated public page returned HTTP 200 in the connected Chrome/Puppeteer check. Viewports of 1440, 1280, 1180, 1024, 900, 768 and 390px were tested. At every width, the Songstats destination stayed inside the navigation container, its text did not overflow, the social dashboard remained inside the viewport, and the document had no horizontal overflow. The dashboard centre aligned with the viewport centre (0px measured offset). At 390px, the navigation links use the intended internal horizontal scrolling while the overall page remains 390px wide. Desktop screenshots were captured at 1440px and 1024px, with a separate dashboard screenshot.
 
 ### P0 — Complete and correct sitemap lastmod values
 
