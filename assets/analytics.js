@@ -304,6 +304,20 @@
         .dg-identity-reference-check{display:inline-flex;align-items:center;gap:4px;margin-top:3px;color:#147d43!important;font-size:.65rem;font-weight:800}
         .dg-identity-reference-check svg{display:block;width:12px;height:12px;flex:0 0 12px;fill:none;stroke:currentColor;stroke-width:1.8}
         .dg-identity-reference-note{flex:0 0 100%;margin:2px 0 0;text-align:center;font-size:.68rem;line-height:1.4;color:inherit;opacity:.82}
+
+        .dg-identity-reference-links .dg-identity-reference-link,.dg-identity-reference-links .dg-identity-reference-link:link,.dg-identity-reference-links .dg-identity-reference-link:visited,.dg-identity-reference-links .dg-identity-reference-link:hover{background:#fff!important;background-color:#fff!important;color:#172033!important;-webkit-text-fill-color:#172033!important;border:1px solid #cbd5df!important;opacity:1!important;filter:none!important;text-shadow:none!important}
+        .dg-identity-reference-links .dg-identity-reference-link *{opacity:1!important;filter:none!important;text-shadow:none!important}
+        .dg-identity-reference-links .dg-identity-reference-copy,.dg-identity-reference-links .dg-identity-reference-copy strong,.dg-identity-reference-links .dg-identity-reference-copy small{color:#172033!important;-webkit-text-fill-color:#172033!important;font-weight:600!important}
+        .dg-identity-reference-links .dg-identity-reference-copy strong{color:#081827!important;-webkit-text-fill-color:#081827!important;font-weight:850!important}
+        .dg-identity-reference-links .dg-identity-reference-copy small{color:#465568!important;-webkit-text-fill-color:#465568!important;font-weight:600!important}
+        .dg-identity-reference-links .dg-identity-reference-logo{background:#e8f5fb!important;color:#185776!important;opacity:1!important;filter:none!important}
+        .dg-identity-reference-links .dg-identity-reference-link[data-brand="findglocal"] .dg-identity-reference-logo{background:#e6f5fc!important;color:#0876a8!important}
+        .dg-identity-reference-links .dg-identity-reference-logo svg{display:block!important;fill:currentColor!important;color:inherit!important;opacity:1!important;visibility:visible!important}
+        .dg-identity-reference-links .dg-identity-reference-logo svg path{fill:currentColor!important;stroke:none!important;opacity:1!important}
+        .dg-identity-reference-links .dg-identity-reference-logo svg circle{fill:#fff!important;stroke:none!important;opacity:1!important}
+        .dg-identity-reference-links .dg-identity-reference-check,.dg-identity-reference-links .dg-identity-reference-check *{color:#147d43!important;-webkit-text-fill-color:#147d43!important;opacity:1!important;font-weight:800!important}
+        .dg-identity-reference-links .dg-identity-reference-check svg{fill:none!important;stroke:#147d43!important}
+        .dg-identity-reference-links .dg-identity-reference-check svg path{fill:none!important;stroke:#147d43!important;stroke-width:1.8!important}
         @media(max-width:560px){.dg-identity-reference-link{flex-basis:100%;max-width:100%}}
       `;
       document.head.appendChild(style);
