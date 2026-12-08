@@ -287,29 +287,47 @@
   }
 
   function addPublicArtistReferences() {
+    if (!document.getElementById("dg-identity-reference-links-v1")) {
+      const style = document.createElement("style");
+      style.id = "dg-identity-reference-links-v1";
+      style.textContent = `
+        .dg-public-artist-references.dg-identity-reference-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:9px;max-width:1020px;margin:12px auto 0!important;line-height:1.35}
+        .dg-identity-reference-label{flex:0 0 100%;text-align:center;font-size:.82rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:inherit}
+        .dg-identity-reference-link{display:flex!important;flex:1 1 255px;align-items:center;gap:9px;max-width:390px;min-width:0;padding:8px 10px!important;border:1px solid #d8dce3!important;border-radius:12px!important;background:#fff!important;color:#172033!important;text-align:left;text-decoration:none!important;box-shadow:0 2px 8px rgba(16,24,40,.07);line-height:1.25}
+        .dg-identity-reference-link:hover{border-color:#d5ad3c!important;box-shadow:0 6px 18px rgba(16,24,40,.12);transform:translateY(-1px)}
+        .dg-identity-reference-logo{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;border-radius:10px;background:#e8f5fb;color:#185776}
+        .dg-identity-reference-logo svg{display:block;width:25px;height:25px;fill:currentColor}
+        .dg-identity-reference-link[data-brand="findglocal"] .dg-identity-reference-logo{color:#1685b7}
+        .dg-identity-reference-copy{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0}
+        .dg-identity-reference-copy strong{font-size:.85rem;color:#172033!important}
+        .dg-identity-reference-copy small{font-size:.74rem;color:#586474!important;line-height:1.3}
+        .dg-identity-reference-check{display:inline-flex;align-items:center;gap:4px;margin-top:3px;color:#147d43!important;font-size:.65rem;font-weight:800}
+        .dg-identity-reference-check svg{display:block;width:12px;height:12px;flex:0 0 12px;fill:none;stroke:currentColor;stroke-width:1.8}
+        .dg-identity-reference-note{flex:0 0 100%;margin:2px 0 0;text-align:center;font-size:.68rem;line-height:1.4;color:inherit;opacity:.82}
+        @media(max-width:560px){.dg-identity-reference-link{flex-basis:100%;max-width:100%}}
+      `;
+      document.head.appendChild(style);
+    }
+
     const footers = document.querySelectorAll("footer");
     footers.forEach((footer) => {
       if (footer.querySelector("[data-dg-public-artist-references]")) return;
-      const row = document.createElement("p");
-      row.className = "dg-public-artist-references";
+      const row = document.createElement("div");
+      row.className = "dg-public-artist-references dg-identity-reference-links";
       row.setAttribute("data-dg-public-artist-references", "true");
-      row.style.cssText = "margin:10px 0 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 12px;font-size:.9em;line-height:1.55";
-      const label = document.createElement("span");
-      label.textContent = "Public artist profiles:";
-      const commusic = document.createElement("a");
-      commusic.href = "https://commusicenter.com/m/diggerman";
-      commusic.target = "_blank";
-      commusic.rel = "noopener noreferrer";
-      commusic.textContent = "Commusic Center — DiggerMan profile";
-      const separator = document.createElement("span");
-      separator.setAttribute("aria-hidden", "true");
-      separator.textContent = "•";
-      const findglocal = document.createElement("a");
-      findglocal.href = "https://www.findglocal.com/ZA/Pongola/942360285829805/DiggerMan";
-      findglocal.target = "_blank";
-      findglocal.rel = "noopener noreferrer";
-      findglocal.textContent = "FindGlocal — DiggerMan listing";
-      row.append(label, commusic, separator, findglocal);
+      row.setAttribute("aria-label", "DiggerMan public artist identity references");
+      row.innerHTML = `
+        <span class="dg-identity-reference-label">Public artist identity references</span>
+        <a class="dg-identity-reference-link" href="https://commusicenter.com/m/diggerman" target="_blank" rel="noopener noreferrer" data-brand="commusic" data-team-checked="true" title="Destination URL checked by The Kingpin Entertainment team. Platform account verification is separate.">
+          <span class="dg-identity-reference-logo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M15 3v11.1a3.4 3.4 0 1 1-1.8-3V6.5l7-1.8v8.4a3.4 3.4 0 1 1-1.8-3V3.8L15 3Z"/></svg></span>
+          <span class="dg-identity-reference-copy"><strong>Commusic Center</strong><small>DiggerMan public musician profile</small><span class="dg-identity-reference-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v5c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-3Z"/><path d="m8.3 12 2.4 2.4 5-5"/></svg>Team-checked destination</span></span>
+        </a>
+        <a class="dg-identity-reference-link" href="https://www.findglocal.com/ZA/Pongola/942360285829805/DiggerMan" target="_blank" rel="noopener noreferrer" data-brand="findglocal" data-team-checked="true" title="Destination URL checked by The Kingpin Entertainment team. Platform account verification is separate.">
+          <span class="dg-identity-reference-logo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 22s7-5.7 7-13a7 7 0 1 0-14 0c0 7.3 7 13 7 13Z"/><circle cx="12" cy="9" r="2.3" fill="#fff"/></svg></span>
+          <span class="dg-identity-reference-copy"><strong>FindGlocal</strong><small>DiggerMan public artist directory listing</small><span class="dg-identity-reference-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v5c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-3Z"/><path d="m8.3 12 2.4 2.4 5-5"/></svg>Team-checked destination</span></span>
+        </a>
+        <p class="dg-identity-reference-note">The Kingpin Entertainment team checked these destination URLs. These badges are not platform-issued artist verification marks or endorsements.</p>
+      `;
       footer.appendChild(row);
     });
   }
