@@ -315,6 +315,12 @@
         .dg-identity-reference-links .dg-identity-reference-logo svg{display:block!important;fill:currentColor!important;color:inherit!important;opacity:1!important;visibility:visible!important}
         .dg-identity-reference-links .dg-identity-reference-logo svg path{fill:currentColor!important;stroke:none!important;opacity:1!important}
         .dg-identity-reference-links .dg-identity-reference-logo svg circle{fill:#fff!important;stroke:none!important;opacity:1!important}
+
+        .dg-identity-reference-links a[data-brand="commusic"] .dg-identity-reference-logo svg,
+        .dg-identity-reference-links a[data-brand="commusic"] .dg-identity-reference-logo svg path{color:#185776!important;fill:#185776!important}
+        .dg-identity-reference-links a[data-brand="findglocal"] .dg-identity-reference-logo svg,
+        .dg-identity-reference-links a[data-brand="findglocal"] .dg-identity-reference-logo svg path{color:#0876a8!important;fill:#0876a8!important}
+
         .dg-identity-reference-links .dg-identity-reference-check,.dg-identity-reference-links .dg-identity-reference-check *{color:#147d43!important;-webkit-text-fill-color:#147d43!important;opacity:1!important;font-weight:800!important}
         .dg-identity-reference-links .dg-identity-reference-check svg{fill:none!important;stroke:#147d43!important}
         .dg-identity-reference-links .dg-identity-reference-check svg path{fill:none!important;stroke:#147d43!important;stroke-width:1.8!important}
