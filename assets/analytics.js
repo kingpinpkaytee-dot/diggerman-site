@@ -342,11 +342,15 @@
           <span class="dg-identity-reference-logo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M15 3v11.1a3.4 3.4 0 1 1-1.8-3V6.5l7-1.8v8.4a3.4 3.4 0 1 1-1.8-3V3.8L15 3Z"/></svg></span>
           <span class="dg-identity-reference-copy"><strong>Commusic Center</strong><small>DiggerMan public musician profile</small><span class="dg-identity-reference-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v5c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-3Z"/><path d="m8.3 12 2.4 2.4 5-5"/></svg>Team-checked destination</span></span>
         </a>
+  <a class="dg-identity-reference-link" href="https://commusicenter.com/mediakit/dico-nhlakanipho-dube" target="_blank" rel="noopener noreferrer" data-brand="commusic-mediakit" title="External artist media kit for Dico Nhlakanipho Dube.">
+    <span class="dg-identity-reference-logo" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 2h8l5 5v14a1 1 0 0 1-1 1H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 1.5V8h4.5"/><path d="M8 12h8v1.6H8zm0 4h8v1.6H8z"/></svg></span>
+    <span class="dg-identity-reference-copy"><strong>Commusic Center Media Kit</strong><small>Dico Nhlakanipho Dube · artist press resource</small></span>
+  </a>
         <a class="dg-identity-reference-link" href="https://www.findglocal.com/ZA/Pongola/942360285829805/DiggerMan" target="_blank" rel="noopener noreferrer" data-brand="findglocal" data-team-checked="true" title="Destination URL checked by The Kingpin Entertainment team. Platform account verification is separate.">
           <span class="dg-identity-reference-logo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 22s7-5.7 7-13a7 7 0 1 0-14 0c0 7.3 7 13 7 13Z"/><circle cx="12" cy="9" r="2.3" fill="#fff"/></svg></span>
           <span class="dg-identity-reference-copy"><strong>FindGlocal</strong><small>DiggerMan public artist directory listing</small><span class="dg-identity-reference-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v5c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-3Z"/><path d="m8.3 12 2.4 2.4 5-5"/></svg>Team-checked destination</span></span>
         </a>
-        <p class="dg-identity-reference-note">The Kingpin Entertainment team checked these destination URLs. These badges are not platform-issued artist verification marks or endorsements.</p>
+        <p class="dg-identity-reference-note">Team-check marks apply only to destinations marked as checked by The Kingpin Entertainment team. They are not platform-issued verification marks or endorsements; the media-kit link is an external press resource.</p>
       `;
       footer.appendChild(row);
     });
