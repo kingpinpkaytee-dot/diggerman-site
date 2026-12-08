@@ -350,6 +350,11 @@
           <span class="dg-identity-reference-logo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 22s7-5.7 7-13a7 7 0 1 0-14 0c0 7.3 7 13 7 13Z"/><circle cx="12" cy="9" r="2.3" fill="#fff"/></svg></span>
           <span class="dg-identity-reference-copy"><strong>FindGlocal</strong><small>DiggerMan public artist directory listing</small><span class="dg-identity-reference-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v5c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-3Z"/><path d="m8.3 12 2.4 2.4 5-5"/></svg>Team-checked destination</span></span>
         </a>
+
+        <a class="dg-identity-reference-link" href="https://kingpinpkaytee-dot.github.io/blog/diggerman-artist-spotlight/#artist-entity-identity" data-brand="artist-identity" aria-label="Open the official Artist DiggerMan identity card" title="Official Artist DiggerMan identity reference">
+          <span class="dg-identity-reference-logo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 12a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4Zm0 2c-4.2 0-7.6 2.1-7.6 4.7V21h15.2v-2.3c0-2.6-3.4-4.7-7.6-4.7Z"/></svg></span>
+          <span class="dg-identity-reference-copy"><strong>Artist DiggerMan</strong><small>Official Identity Card · Dico Nhlakanipho Dube</small></span>
+        </a>
         <p class="dg-identity-reference-note">Team-check marks apply only to destinations marked as checked by The Kingpin Entertainment team. They are not platform-issued verification marks or endorsements; the media-kit link is an external press resource.</p>
       `;
       footer.appendChild(row);
