@@ -286,8 +286,37 @@
     });
   }
 
+  function addPublicArtistReferences() {
+    const footers = document.querySelectorAll("footer");
+    footers.forEach((footer) => {
+      if (footer.querySelector("[data-dg-public-artist-references]")) return;
+      const row = document.createElement("p");
+      row.className = "dg-public-artist-references";
+      row.setAttribute("data-dg-public-artist-references", "true");
+      row.style.cssText = "margin:10px 0 0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 12px;font-size:.9em;line-height:1.55";
+      const label = document.createElement("span");
+      label.textContent = "Public artist profiles:";
+      const commusic = document.createElement("a");
+      commusic.href = "https://commusicenter.com/m/diggerman";
+      commusic.target = "_blank";
+      commusic.rel = "noopener noreferrer";
+      commusic.textContent = "Commusic Center — DiggerMan profile";
+      const separator = document.createElement("span");
+      separator.setAttribute("aria-hidden", "true");
+      separator.textContent = "•";
+      const findglocal = document.createElement("a");
+      findglocal.href = "https://www.findglocal.com/ZA/Pongola/942360285829805/DiggerMan";
+      findglocal.target = "_blank";
+      findglocal.rel = "noopener noreferrer";
+      findglocal.textContent = "FindGlocal — DiggerMan listing";
+      row.append(label, commusic, separator, findglocal);
+      footer.appendChild(row);
+    });
+  }
+
   function initialise() {
     createUi();
+    addPublicArtistReferences();
     document.addEventListener("click", handleClick, true);
 
     const choice = readChoice();
