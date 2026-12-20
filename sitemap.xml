@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/f_auto,q_auto,w_700/v1794931432/diggerman/seo/celestial-frequency-2-album-artwork.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY 2.0 album artwork</image:title><image:caption>Official DiggerMan CELESTIAL FREQUENCY 2.0 album cover artwork.</image:caption></image:image>
+  <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/</loc><lastmod>2026-12-20</lastmod><image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/f_auto,q_auto,w_700/v1794931432/diggerman/seo/celestial-frequency-2-album-artwork.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY 2.0 album artwork</image:title><image:caption>Official DiggerMan CELESTIAL FREQUENCY 2.0 album cover artwork.</image:caption></image:image>
     <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/f_auto,q_auto,w_700/v1794931484/diggerman/seo/no-looking-back-album-artwork.jpg</image:loc><image:title>DiggerMan NO LOOKING BACK upcoming double album artwork</image:title><image:caption>Upcoming DiggerMan double album scheduled for 15 December 2026.</image:caption></image:image>
     <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/f_auto,q_auto,w_700/v1794931031/diggerman/seo/diggerman-sega-release-artwork.jpg</image:loc><image:title>DiggerMan SEGA single artwork</image:title><image:caption>Official DiggerMan SEGA single cover artwork.</image:caption></image:image></url>
   <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/promotions/celestial-smartlinks/</loc><lastmod>2026-12-08</lastmod></url>
@@ -77,7 +77,7 @@
   <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-2-0/celestial-frequency-remix-2-0/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/genres/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/privacy/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/music/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/music/</loc><lastmod>2026-12-20</lastmod></url>
   <url>
     <loc>https://kingpinpkaytee-dot.github.io/diggerman-site/gallery/</loc>
     <lastmod>2026-12-08</lastmod>
@@ -124,4 +124,5 @@
     <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/v1796276860/diggerman/gallery/celestial-frequency/promo-street.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY campaign — Riverlea to the World</image:title><image:caption>Riverlea to the World — official DiggerMan CELESTIAL FREQUENCY campaign visual.</image:caption></image:image>
     <image:image><image:loc>https://res.cloudinary.com/dgeipeicd/image/upload/v1796276864/diggerman/gallery/celestial-frequency/promo-studio.jpg</image:loc><image:title>DiggerMan CELESTIAL FREQUENCY campaign — Real Music, Real Stories</image:title><image:caption>Real Music, Real Stories — official DiggerMan CELESTIAL FREQUENCY campaign visual.</image:caption></image:image>
   </url>
+<url><loc>https://kingpinpkaytee-dot.github.io/diggerman-site/mixes/diggerman-mix-2026/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
