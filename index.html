@@ -117,9 +117,41 @@ body{background:transparent !important;background-color:transparent !important;}
 </style>
 
 <style id="diggerman-white-glass-typography-v1">
-/* Scoped restoration: do not impose white text on the whole page. Existing section and component styles determine text color. Preserve only link readability decoration. */
+
+/* WHITE-GLASS CONTRACT: copy over photography and translucent dark panels stays white;
+   opaque light cards retain their independent dark typography. */
+body{color:rgba(255,255,255,.92)!important}
+body :is(h1,h2,h3,h4,h5,h6,p,li,small,span,strong,em,blockquote,figcaption,dt,dd):not(.card *):not(.gallery-card *):not(.article *):not(.links a *):not(.team-outbound-link *):not(.profile-link-card *):not(.identity-card *){
+  color:rgba(255,255,255,.90)!important;
+  -webkit-text-fill-color:rgba(255,255,255,.90)!important;
+}
+body :is(.quote,.dek,.lead,.byline,.caption,.muted):not(.card *):not(.gallery-card *):not(.article *):not(.links a *):not(.team-outbound-link *):not(.profile-link-card *):not(.identity-card *){
+  color:rgba(255,255,255,.86)!important;
+  -webkit-text-fill-color:rgba(255,255,255,.86)!important;
+}
+#artist-discovery-network{
+  box-sizing:border-box;max-width:1100px;margin:24px auto!important;
+  padding:22px clamp(16px,3vw,24px)!important;
+  border:1px solid rgba(213,173,50,.62)!important;
+  border-top:2px solid #d5ad32!important;border-radius:14px!important;
+  background:linear-gradient(135deg,rgba(5,13,27,.80),rgba(16,24,39,.76))!important;
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+  color:rgba(255,255,255,.92)!important;
+}
+#artist-discovery-network :is(h2,h3,p,li,small,strong){
+  color:rgba(255,255,255,.92)!important;
+  -webkit-text-fill-color:rgba(255,255,255,.92)!important;
+}
+#artist-discovery-network a:not(.team-outbound-link):not(.profile-link-card){
+  color:#f3df9a!important;-webkit-text-fill-color:#f3df9a!important;
+}
+#artist-discovery-network :is(.team-outbound-link,.profile-link-card){
+  background:#fff!important;color:#172033!important;-webkit-text-fill-color:#172033!important;
+}
+
+.quote,footer{color:rgba(255,255,255,.86)!important;-webkit-text-fill-color:rgba(255,255,255,.86)!important}
+footer strong{color:#d5ad32!important;-webkit-text-fill-color:#d5ad32!important}
 body :is(a,.nav a,.btn){text-shadow:0 1px 3px rgba(0,0,0,.48)}
-body :is(a[href*="spotify"],a[href*="tidal"],a[href*="apple"],a[href*="deezer"],a[href*="amazon"],a[href*="youtube"],a[href*="shazam"],a[href*="qobuz"],a[href*="soundcloud"]){text-decoration-thickness:1px;text-underline-offset:3px}
 </style>
 <style id="diggerman-social-dashboard-v1">
 .dg-social-dashboard{box-sizing:border-box;max-width:1120px;margin:34px auto 28px;padding:24px clamp(16px,3vw,28px);border:1px solid rgba(225,184,78,.58);border-radius:20px;background:linear-gradient(135deg,rgba(5,13,27,.88),rgba(16,24,39,.82));backdrop-filter:blur(9px);box-shadow:0 16px 44px rgba(0,0,0,.24);color:#fff}
