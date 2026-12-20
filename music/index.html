@@ -27,6 +27,52 @@ body{background:transparent !important;background-color:transparent !important;}
 .dg-google-status-wrap{position:relative!important;z-index:10002!important;}
 @media(max-width:600px){#diggerman-avatar-watermark-v2{background-size:auto 100vh;background-position:center 25%;}}
 </style>
+<style id="diggerman-white-glass-typography-v1">
+
+/* WHITE-GLASS CONTRACT: copy over photography and translucent dark panels stays white;
+   opaque light cards retain their independent dark typography. */
+body{color:rgba(255,255,255,.92)!important}
+body :is(h1,h2,h3,h4,h5,h6,p,li,small,span,strong,em,blockquote,figcaption,dt,dd):not(.card *):not(.gallery-card *):not(.article *):not(.links a *):not(.team-outbound-link *):not(.profile-link-card *):not(.identity-card *){
+  color:rgba(255,255,255,.90)!important;
+  -webkit-text-fill-color:rgba(255,255,255,.90)!important;
+}
+body :is(.quote,.dek,.lead,.byline,.caption,.muted):not(.card *):not(.gallery-card *):not(.article *):not(.links a *):not(.team-outbound-link *):not(.profile-link-card *):not(.identity-card *){
+  color:rgba(255,255,255,.86)!important;
+  -webkit-text-fill-color:rgba(255,255,255,.86)!important;
+}
+#artist-discovery-network{
+  box-sizing:border-box;max-width:1100px;margin:24px auto!important;
+  padding:22px clamp(16px,3vw,24px)!important;
+  border:1px solid rgba(213,173,50,.62)!important;
+  border-top:2px solid #d5ad32!important;border-radius:14px!important;
+  background:linear-gradient(135deg,rgba(5,13,27,.80),rgba(16,24,39,.76))!important;
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+  color:rgba(255,255,255,.92)!important;
+}
+#artist-discovery-network :is(h2,h3,p,li,small,strong){
+  color:rgba(255,255,255,.92)!important;
+  -webkit-text-fill-color:rgba(255,255,255,.92)!important;
+}
+#artist-discovery-network a:not(.team-outbound-link):not(.profile-link-card){
+  color:#f3df9a!important;-webkit-text-fill-color:#f3df9a!important;
+}
+#artist-discovery-network :is(.team-outbound-link,.profile-link-card){
+  background:#fff!important;color:#172033!important;-webkit-text-fill-color:#172033!important;
+}
+
+.hero .lead{color:rgba(255,255,255,.90)!important;-webkit-text-fill-color:rgba(255,255,255,.90)!important}
+.button.outline{color:rgba(255,255,255,.94)!important;-webkit-text-fill-color:rgba(255,255,255,.94)!important}
+.footer{color:rgba(255,255,255,.84)!important;-webkit-text-fill-color:rgba(255,255,255,.84)!important}
+.stat,.release-card,.detail,.dsp a,.tools input,.tools select{
+  background-color:#fff!important;color:#0b1020!important;-webkit-text-fill-color:#0b1020!important;
+}
+.stat :is(strong,span),.release-card :is(h2,h3,p,small,span,strong,em),.detail :is(h2,h3,p,small,span,strong,em),.dsp a{
+  color:#0b1020!important;-webkit-text-fill-color:#0b1020!important;
+}
+.stat strong{color:#8a6814!important;-webkit-text-fill-color:#8a6814!important}
+.release-card .muted,.detail .muted{color:#687080!important;-webkit-text-fill-color:#687080!important}
+.tools input,.tools select{color:#0b1020!important;-webkit-text-fill-color:#0b1020!important}
+</style>
 </head><body>
 <div id="diggerman-avatar-watermark-v2" aria-hidden="true"></div>
 <div class="dg-google-status-wrap"><div id="diggerman-google-status-badge" class="dg-google-status" role="note" aria-label="Google site verification file is published and Search Console search data is connected. This is not a Google artist verification badge or endorsement." title="The Google verification file is published and Search Console search data is connected. This is not a Google-issued artist identity badge, endorsement, or partnership certification."><span class="dg-google-status__g" aria-hidden="true">G</span><span class="dg-google-status__copy"><strong>Google Search Console</strong><small>Verification file live · search data connected</small></span></div></div>
