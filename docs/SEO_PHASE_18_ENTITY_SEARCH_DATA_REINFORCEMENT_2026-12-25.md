@@ -50,3 +50,13 @@ GitHub source changes and structured-data syntax were validated. A live Google R
 - `diggerman-media-press-kit/index.html`
 - `thekingpin-entertainment-site/index.html`
 - `thekingpin-entertainment-site/riverlea-west-archive/index.html`
+
+## Search snippet improvements
+Four high-intent pages now use more natural, distinct title tags and concise descriptions that connect the artist name with the full public artist name and the page's purpose:
+
+- Official Artist Website — DiggerMan / Dico Nhlakanipho Dube
+- Official Music Catalogue — 68-track catalogue, albums, EPs and singles
+- Artist Spotlight — DiggerMan / Dico Nhlakanipho Dube and Riverlea
+- Official Press Kit — DiggerMan / Dico Nhlakanipho Dube
+
+The previous repeated “Search Dico or DiggerMan” phrasing was replaced with natural page descriptions. The descriptions now range from 143 to 156 characters.
