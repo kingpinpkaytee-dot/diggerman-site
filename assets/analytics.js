@@ -14,7 +14,7 @@
 
 
   const CONFIG = {
-    containerId: "GTM-KWM2BWTS",
+    containerId: "GTM-TJVCZRL7",
     consentKey: "diggerman_analytics_consent_v1",
     privacyPath: "/diggerman-site/privacy/"
   };
