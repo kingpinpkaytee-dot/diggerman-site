@@ -2,11 +2,12 @@
   "artist": "DiggerMan",
   "artistSpotifyUrl": "https://open.spotify.com/artist/7fSMDP0eWrFwYol9Vye2Ty",
   "musicBrainzArtistUrl": "https://musicbrainz.org/artist/56a9fd42-e71b-4292-93b2-6662e1588503",
-  "generatedDate": "2026-11-16",
+  "generatedDate": "2026-12-25",
   "catalogueSummary": {
     "musicBrainzReleaseGroups": 25,
     "spotifyVerifiedTracks": 68,
-    "officialListingOnly": true
+    "officialListingOnly": true,
+    "artistLauncherTrackPages": 14
   },
   "dataNotes": [
     "Release and artist identity references are linked to MusicBrainz.",
@@ -543,7 +544,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/1FIZWQgcnldaGmf4dYmYMM",
           "releaseSpotifyId": "1FIZWQgcnldaGmf4dYmYMM",
           "cover": "https://i.scdn.co/image/ab67616d0000b273d7e6c1761fb9370d25e3a954",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-signal/celestial-signal/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-signal/celestial-signal/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/celestial-signal"
         },
         {
           "title": "Celestial Signal - Remake",
@@ -560,7 +562,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/1FIZWQgcnldaGmf4dYmYMM",
           "releaseSpotifyId": "1FIZWQgcnldaGmf4dYmYMM",
           "cover": "https://i.scdn.co/image/ab67616d0000b273d7e6c1761fb9370d25e3a954",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-signal/celestial-signal-remake/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-signal/celestial-signal-remake/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-celestial-signal-remake"
         }
       ],
       "spotifyUrl": "https://open.spotify.com/album/1FIZWQgcnldaGmf4dYmYMM",
@@ -997,7 +1000,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/we-are-one-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/we-are-one-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-we-are-one-1-0"
         },
         {
           "title": "African Night (Remix) - 2.0",
@@ -1014,7 +1018,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/african-night-remix-2-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/african-night-remix-2-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-african-night-remix-2-0"
         },
         {
           "title": "Running Through The Lights - 1.0",
@@ -1031,7 +1036,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/running-through-the-lights-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/running-through-the-lights-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-running-through-the-lights-1-0"
         },
         {
           "title": "Heartbeat Of Africa - 1.0",
@@ -1048,7 +1054,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/heartbeat-of-africa-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/heartbeat-of-africa-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-heartbeat-of-africa-1-0"
         },
         {
           "title": "Dance With The Fire - 1.0",
@@ -1065,7 +1072,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/dance-with-the-fire-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/dance-with-the-fire-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-dance-with-the-fire-1-0"
         },
         {
           "title": "Golden Horizon - 1.0",
@@ -1082,7 +1090,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/golden-horizon-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/golden-horizon-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-golden-horizon-1-0"
         },
         {
           "title": "Funk In The City (Remix) - 2.0",
@@ -1116,7 +1125,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/lights-out-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/lights-out-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-lights-out-1-0"
         },
         {
           "title": "Log Drum Supremacy - 1.0",
@@ -1133,7 +1143,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/log-drum-supremacy-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/log-drum-supremacy-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-log-drum-supremacy-1-0"
         },
         {
           "title": "MIDNIGHT MOTION - 1.0",
@@ -1167,7 +1178,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/no-limits-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/no-limits-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-no-limits-1-0"
         },
         {
           "title": "Full Power - 1.0",
@@ -1201,7 +1213,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
           "releaseSpotifyId": "7lqm8FtW2WRLdzht6n06Rp",
           "cover": "https://i.scdn.co/image/ab67616d0000b2735d5f270cd281087227873297",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/celestial-frequency-1-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-1-0/celestial-frequency-1-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-celestial-frequency-1-0"
         }
       ],
       "spotifyUrl": "https://open.spotify.com/album/7lqm8FtW2WRLdzht6n06Rp",
@@ -1264,7 +1277,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/5PaiObom2fqu3nOilPtY3e",
           "releaseSpotifyId": "5PaiObom2fqu3nOilPtY3e",
           "cover": "https://i.scdn.co/image/ab67616d0000b273c02de0b8fb8a9f2b449ab8c1",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-2-0/we-are-one-remix-2-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-2-0/we-are-one-remix-2-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-we-are-one-remix-2-0"
         },
         {
           "title": "African Night - 1.0",
@@ -1349,7 +1363,8 @@
           "releaseSpotifyUrl": "https://open.spotify.com/album/5PaiObom2fqu3nOilPtY3e",
           "releaseSpotifyId": "5PaiObom2fqu3nOilPtY3e",
           "cover": "https://i.scdn.co/image/ab67616d0000b273c02de0b8fb8a9f2b449ab8c1",
-          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-2-0/golden-horizon-remix-2-0/"
+          "pageUrl": "https://kingpinpkaytee-dot.github.io/diggerman-site/music/tracks/celestial-frequency-2-0/golden-horizon-remix-2-0/",
+          "artistLauncherUrl": "https://app.artistlauncher.com/t/kingpinpkaytee-golden-horizon-remix-2-0"
         },
         {
           "title": "Funk In The City - 1.0",
@@ -1474,5 +1489,7 @@
       "spotifyUrl": "https://open.spotify.com/album/5PaiObom2fqu3nOilPtY3e",
       "musicBrainzArtistUrl": "https://musicbrainz.org/artist/56a9fd42-e71b-4292-93b2-6662e1588503"
     }
-  ]
+  ],
+  "artistLauncherProfileUrl": "https://app.artistlauncher.com/a/kingpinpkaytee",
+  "artistLauncherCatalogueUrl": "https://app.artistlauncher.com/pg/diggerman"
 }
