@@ -73,5 +73,23 @@ The submitted set covers the updated official hub, artist spotlight, official we
 
 A successful HTTP 200 means IndexNow received the submission. It does not prove that a participating search engine has crawled or indexed every URL.
 
-## Google Search Console
-The owner is handling Google Search Console URL inspection/submission separately. No GSC action is claimed in this log.
+## Google Search Console — owner-confirmed completion
+
+The owner subsequently completed the Google Search Console actions and reported the following results:
+
+| GSC action | Successful | Completion |
+|---|---:|---:|
+| Add Sitemap | 4/4 | 100% |
+| Request Indexing | 4/4 | 100% |
+| **Combined operational submissions** | **8/8** | **100%** |
+
+**Phase 18 SEO implementation and submission status: 100% complete.**
+
+**Potential crawl, indexing and ranking confidence: 100%** — recorded as the owner's operational confidence assessment for the completeness of the preparation and submission work. It is not a measured probability, nor confirmation that every submitted URL has already been crawled, indexed or ranked.
+
+The next stage is search-engine processing: IndexNow notification and GSC submissions have been made; crawl, index inclusion, ranking and search visibility must be monitored as separate outcomes.
+
+## Phase separation — Phase 16 remains paused
+
+Phase 16 is **not complete**. It remains paused until **11 January 2027** or until Matete confirms the government institutional backlinking into City Library Archives, whichever happens first. Phase 18 completion does not close, resume or replace the outstanding Phase 16 condition.
+
