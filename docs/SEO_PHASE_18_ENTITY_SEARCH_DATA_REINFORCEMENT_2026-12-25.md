@@ -60,3 +60,18 @@ Four high-intent pages now use more natural, distinct title tags and concise des
 - Official Press Kit — DiggerMan / Dico Nhlakanipho Dube
 
 The previous repeated “Search Dico or DiggerMan” phrasing was replaced with natural page descriptions. The descriptions now range from 143 to 156 characters.
+
+## IndexNow notification — submitted successfully
+On 2026-12-25, the IndexNow global endpoint accepted a bulk submission for the DiggerMan website host:
+- Host: `kingpinpkaytee-dot.github.io`
+- Endpoint: `https://api.indexnow.org/indexnow`
+- HTTP response: `200 OK`
+- Submitted URL count: **28 unique URLs**
+- The selected key file was verified live at the root host and returned HTTP 200 with the expected key text before submission.
+
+The submitted set covers the updated official hub, artist spotlight, official website and music catalogue, press kit, company site and Riverlea West Archive; 14 ArtistLauncher-linked track pages; the DiggerMan Mix 2026 page; the central entity JSON and catalogue JSON; and the root and relevant sub-site sitemaps.
+
+A successful HTTP 200 means IndexNow received the submission. It does not prove that a participating search engine has crawled or indexed every URL.
+
+## Google Search Console
+The owner is handling Google Search Console URL inspection/submission separately. No GSC action is claimed in this log.
