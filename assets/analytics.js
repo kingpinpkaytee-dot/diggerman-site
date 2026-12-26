@@ -7,7 +7,7 @@
   // Load the shared official social footer on every DiggerMan catalogue page.
   // Existing homepage/social dashboard content is preserved and augmented in place.
   const socialFooterScript = document.createElement("script");
-  socialFooterScript.src = "https://kingpinpkaytee-dot.github.io/social-footer.js?v=20261220-1390";
+  socialFooterScript.src = "https://kingpinpkaytee-dot.github.io/social-footer.js?v=20261226-2030-findglocal";
   socialFooterScript.defer = true;
   socialFooterScript.crossOrigin = "anonymous";
   document.head.appendChild(socialFooterScript);
