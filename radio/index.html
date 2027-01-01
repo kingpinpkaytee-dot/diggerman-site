@@ -117,6 +117,69 @@ header,main,footer{width:min(1080px,calc(100% - 32px));margin-inline:auto}.top{p
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin:20px 0}.card{background:rgba(15,23,34,.94);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,26px);box-shadow:0 12px 34px rgba(0,0,0,.2)}h2{font-size:clamp(1.45rem,3vw,2rem);margin:0 0 12px}h3{color:var(--gold2);margin:0 0 8px}.metric{font-size:clamp(2.5rem,6vw,3.8rem);font-weight:950;line-height:1.1;color:var(--gold2);letter-spacing:-.04em}.muted{color:var(--muted)}.small{font-size:.86rem;color:var(--muted)}#ledger .station-time-note{margin:10px 0 14px;color:#fff!important;font-size:.92rem}#ledger .table-wrap tbody td{color:#fff!important}#ledger .table-wrap tbody td time{color:#fff!important}.player{display:block;width:100%;height:56px;border:0;border-radius:10px;background:#0a1018}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:520px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid rgba(255,255,255,.12)}th{color:var(--gold2);font-size:.82rem;text-transform:uppercase;letter-spacing:.06em}td time{font-variant-numeric:tabular-nums;white-space:nowrap}.pill{display:inline-block;padding:3px 9px;border-radius:999px;background:rgba(120,214,161,.12);color:var(--green);font-size:.78rem;font-weight:800}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.btn{display:inline-block;padding:10px 15px;border-radius:9px;background:var(--gold);color:#111;text-decoration:none;font-weight:900}.btn.secondary{background:transparent;border:1px solid var(--gold);color:var(--gold2)}.note{border-left:3px solid var(--gold);padding:12px 15px;background:rgba(255,255,255,.045);color:var(--muted);font-size:.9rem}footer{padding:30px 0 44px;border-top:1px solid var(--line);margin-top:34px;color:var(--muted);font-size:.88rem}
 @media(max-width:600px){.hero{padding-top:36px}.nav{gap:10px 13px;font-size:.86rem}body{background-attachment:scroll}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Southside playlist visibility repair: keep all schedule labels and values readable. */
+#southside-playlist-evidence {
+  display:block!important;
+  position:relative!important;
+  z-index:5!important;
+  visibility:visible!important;
+  opacity:1!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+#southside-playlist-evidence .station-time-note,
+#southside-playlist-evidence .station-time-note *,
+#southside-playlist-evidence .southside-playlist-table,
+#southside-playlist-evidence .southside-playlist-table thead,
+#southside-playlist-evidence .southside-playlist-table tbody,
+#southside-playlist-evidence .southside-playlist-table tr,
+#southside-playlist-evidence .southside-playlist-table th,
+#southside-playlist-evidence .southside-playlist-table td,
+#southside-playlist-evidence .southside-playlist-table td time {
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  visibility:visible!important;
+  opacity:1!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.75)!important;
+}
+#southside-playlist-evidence .southside-time-table-wrap {
+  display:block!important;
+  width:100%!important;
+  min-height:190px!important;
+  overflow-x:auto!important;
+  visibility:visible!important;
+  opacity:1!important;
+}
+#southside-playlist-evidence .southside-playlist-table {
+  display:table!important;
+  width:100%!important;
+  min-width:520px!important;
+  table-layout:auto!important;
+  border-collapse:collapse!important;
+}
+#southside-playlist-evidence .southside-playlist-table thead {display:table-header-group!important}
+#southside-playlist-evidence .southside-playlist-table tbody {display:table-row-group!important}
+#southside-playlist-evidence .southside-playlist-table tr {display:table-row!important}
+#southside-playlist-evidence .southside-playlist-table th,
+#southside-playlist-evidence .southside-playlist-table td {
+  display:table-cell!important;
+  padding:12px 10px!important;
+  text-align:left!important;
+  border-bottom:1px solid rgba(255,255,255,.22)!important;
+  background:rgba(255,255,255,.035)!important;
+}
+#southside-playlist-evidence .southside-playlist-table th {
+  font-weight:850!important;
+  letter-spacing:.04em!important;
+  background:rgba(213,173,50,.16)!important;
+}
+#southside-playlist-evidence .southside-playlist-table td time {
+  display:inline!important;
+  font-weight:800!important;
+  white-space:nowrap!important;
+}
+
 </style>
 </head>
 <body>
@@ -167,11 +230,11 @@ header,main,footer{width:min(1080px,calc(100% - 32px));margin-inline:auto}.top{p
     <span class="pill">Artist ranking: 5th</span>
    </article>
   </div>
-  <article class="card">
-   <h3>Southside Stereo · 23 December 2026</h3>
+  <article class="card" id="southside-playlist-evidence" aria-labelledby="southside-playlist-title">
+   <h3 id="southside-playlist-title">Southside Stereo · 23 December 2026</h3>
    <p class="station-time-note">Time evidence: Radioguide.fm identifies the timestamps in its published Southside Stereo playlist for <strong>23 December 2026</strong> as station time — Johannesburg (UTC+2). These are published playlist timestamps, not a programme schedule or a separate audio recording.</p>
-   <div class="table-wrap">
-    <table>
+   <div class="table-wrap southside-time-table-wrap">
+    <table id="southside-playlist-table" class="southside-playlist-table" aria-label="Southside Stereo playlist entries for 23 December 2026">
      <thead><tr><th scope="col">Station time</th><th scope="col">Track</th><th scope="col">Evidence</th></tr></thead>
      <tbody>
       <tr><td><time datetime="2026-12-23T07:46:00+02:00">07:46</time></td><td>Fairy Tales</td><td>Playlist entry</td></tr>
